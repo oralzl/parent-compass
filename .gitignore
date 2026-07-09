@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.next-dev/
+.next-build/
+out/
+dist/
+/pbl-projects/
+*.db
+!data/child-development-tech-tree.db
+data/pbl-so.sqlite
+data/pbl-so.sqlite-shm
+data/pbl-so.sqlite-wal
+*.db-shm
+*.db-wal
+tsconfig.tsbuildinfo
+npm-debug.log*
+.DS_Store
