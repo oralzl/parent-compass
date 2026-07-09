@@ -7,7 +7,7 @@ This project is agent-first. The MCP server writes local data; the web app is an
 After cloning the repo, ask your agent:
 
 ```text
-Use the pbl-install-guide skill in this repo to set up the local PBL SO system.
+请使用这个项目里的 pbl-install-guide skill，帮我部署和连接 Parent Compass / 养育罗盘：https://github.com/oralzl/parent-compass
 ```
 
 ## MCP Server

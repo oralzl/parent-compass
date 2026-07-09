@@ -9,7 +9,7 @@
 面向 agent 的首次部署，可以直接让 agent 使用仓库里的安装引导 skill：
 
 ```text
-Use the pbl-install-guide skill in this repo to set up the local PBL SO system.
+请使用这个项目里的 pbl-install-guide skill，帮我部署和连接 Parent Compass / 养育罗盘：https://github.com/oralzl/parent-compass
 ```
 
 完整安装说明见 [docs/agent-installation.md](docs/agent-installation.md)。
