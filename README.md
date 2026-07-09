@@ -17,6 +17,16 @@ Parent Compass 面向愿意用 AI agent 做家庭观察助手的家长。它不�
 - **审计 AI 写了什么**：网页不是主要输入口，而是家长检查 agent 工作的地方。你可以看到原始日志、洞察、项目、来源快照和发展图谱关系，发现不对就让 agent 修改。
 - **保护家庭数据**：默认数据留在本机 SQLite，不依赖云端账号；适合本地单用户或可信内网使用。
 
+## 可以配合哪些 Agent
+
+Parent Compass 不绑定某一个 AI 客户端。常见的本地 agent 都可以接入，例如 Codex、Claude Code、OpenClaw、Hermes 等。
+
+接入条件很简单：
+
+- agent 能配置 stdio MCP server；
+- agent 能读取或安装本项目的 `.agents/skills/`；
+- 家长把观察和修改意见告诉 agent，agent 通过 MCP 写入本地数据库。
+
 ## 快速开始
 
 面向 agent 的首次部署，可以直接让 agent 使用仓库里的安装引导 skill：

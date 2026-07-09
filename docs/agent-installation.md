@@ -2,6 +2,8 @@
 
 This project is agent-first. The MCP server writes local data; the web app is an audit view.
 
+It can be used with common local agents such as Codex, Claude Code, OpenClaw, and Hermes. The target agent only needs stdio MCP support plus a way to read or install this repo's `.agents/skills/`.
+
 ## First Prompt
 
 After cloning the repo, ask your agent:
